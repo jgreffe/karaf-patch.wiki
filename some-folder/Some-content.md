@@ -1,4 +1,4 @@
 # My title
 content
 
-![some-image](images/Screenshot_3.jpg)
+![some-image](./images/Screenshot_3.jpg)
